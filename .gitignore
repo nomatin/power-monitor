@@ -1,0 +1,16 @@
+# Altium Designer local history, previews and generated outputs
+/Board/**/History/
+/Board/**/__Previews/
+/Board/**/Project Logs for */
+/Board/**/Project Outputs for */
+/Board/**/*.PrjPcbStructure
+*.PcbDocPreview
+*.SchDocPreview
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.PrjPcb.Zip
+*.~lock.*
+
+# Windows Explorer
+Thumbs.db
+Desktop.ini
