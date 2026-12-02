@@ -1,3 +1,5 @@
-# Logger
+# Power Monitor
 
-Data logger PCB.
+Power monitoring PCB.
+
+Licensed under [GNU GPL v3.0](LICENSE).
