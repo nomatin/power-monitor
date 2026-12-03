@@ -2,7 +2,7 @@
 G04 Layer_Color=0*
 %FSLAX45Y45*%
 %MOMM*%
-%TF.SameCoordinates,385485AA-A2AA-47DC-91B7-0C1D294FA8EC*%
+%TF.SameCoordinates,6F5F257A-F893-403D-95F4-4715D47615DF*%
 %TF.FilePolarity,Positive*%
 %TF.FileFunction,NonPlated,1,2,NPTH,Drill*%
 %TF.Part,Single*%
@@ -35,5 +35,5 @@ D03*
 D89*
 X6600000D02*
 D03*
-%TF.MD5,351d14ef71b1f5dec53428445a14959f*%
+%TF.MD5,20f6dd4233d77bf11e0af8d6e999ad6a*%
 M02*

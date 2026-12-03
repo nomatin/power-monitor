@@ -3,7 +3,7 @@ G04 Layer_Physical_Order=2*
 G04 Layer_Color=16711680*
 %FSLAX45Y45*%
 %MOMM*%
-%TF.SameCoordinates,385485AA-A2AA-47DC-91B7-0C1D294FA8EC*%
+%TF.SameCoordinates,6F5F257A-F893-403D-95F4-4715D47615DF*%
 %TF.FilePolarity,Positive*%
 %TF.FileFunction,Copper,L2,Bot,Signal*%
 %TF.Part,Single*%
@@ -934,5 +934,5 @@ X4700000Y2620000D02*
 D03*
 X4760000D02*
 D03*
-%TF.MD5,4a70b0b78ecd014490a8d71dff011852*%
+%TF.MD5,c315cd672eb51b1f65e329467442a461*%
 M02*

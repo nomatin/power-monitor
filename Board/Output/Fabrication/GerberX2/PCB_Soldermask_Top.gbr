@@ -2,7 +2,7 @@
 G04 Layer_Color=8388736*
 %FSLAX45Y45*%
 %MOMM*%
-%TF.SameCoordinates,385485AA-A2AA-47DC-91B7-0C1D294FA8EC*%
+%TF.SameCoordinates,6F5F257A-F893-403D-95F4-4715D47615DF*%
 %TF.FilePolarity,Negative*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.Part,Single*%
@@ -664,5 +664,5 @@ D03*
 D83*
 X3362000D02*
 D03*
-%TF.MD5,a56e7d5a083bd243e4b5573020febbe0*%
+%TF.MD5,c94dffcfe9486c94a421aea86a9d27f5*%
 M02*
